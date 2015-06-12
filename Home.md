@@ -1,0 +1,65 @@
+The European Variation Archive is an open-access database of all types of genetic variation data from all species. ​All users can download ​data from any​ ​study, or submit their own data to the archive.
+
+Some of the submitted are not only archived, but also processed for future queries by study, gene, chromosomal location or dbSNP identifier, using two different mechanisms: the Variant Browser in our website (http://www.ebi.ac.uk/eva/?Variant%20Browser) or the REST web services API described below. The website also consumes these web services.
+
+
+## Archive global information
+
+### Species
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/meta/species/count
+
+Returns the number of species that have been registered in the archive.
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/meta/species/list
+
+List the species registered in the archive that are or will be ready to load in the variant browser. If the argument "loaded=true" is provided, the results will be restricted to the species already loaded in the Variant Browser.
+
+### Studies
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/meta/studies/count
+
+Returns the number of studies that have been registered in the archive.
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/meta/studies/all
+
+Displays information about all the studies that have been registered in the archive.
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/meta/studies/list?species=hsapiens_grch37
+
+Lists the studies available in the Variant Browser for a given species.
+
+The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+
+
+### Files
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/meta/files/count
+
+Returns the number of files that have been registered in the archive.
+
+
+## Studies
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/studies/PRJEB4019/summary<br/>
+http://www.ebi.ac.uk/eva/webservices/rest/v1/studies/estd219/summary?structural=true
+
+Displays information about a study. By default, it searches in the list of short variation studies. The "structural=true" argument must be provided to search in the DGVA repository, containing structural variation studies.
+
+## Variants
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/segments/11:128446-128446/variants?species=hsapiens_grch37
+
+Retrieves the variants in a genomic region. The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+
+Other optional arguments allow to filter by different criteria:
+
+**annot-ct**: Consequence type
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/genes/PAX6/variants?species=hsapiens_grch37&limit=10
+
+Retrieves the variants in a gene. The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+
+
+## GA4GH
+
