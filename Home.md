@@ -46,11 +46,25 @@ http://www.ebi.ac.uk/eva/webservices/rest/v1/studies/estd219/summary?structural=
 
 Displays information about a study. By default, it searches in the list of short variation studies. The "structural=true" argument must be provided to search in the DGVA repository, containing structural variation studies.
 
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/studies/PRJEB4019/view?species=hsapiens_grch37
+
+Displays the most basic information about a study available in the Variant Browser: name, unique identifier and number of files.
+
+The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/studies/PRJEB5829/files?species=hsapiens_grch37
+
+Displays information about the files available in the Variant Browser for a given study.
+
+The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+
 ## Variants
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/segments/11:128446-128446/variants?species=hsapiens_grch37
 
-Retrieves the variants in a genomic region. The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+Retrieves the variants in a genomic region.
+
+The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
 
 Other optional arguments allow to filter by different criteria:
 
@@ -58,7 +72,9 @@ Other optional arguments allow to filter by different criteria:
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/genes/PAX6/variants?species=hsapiens_grch37&limit=10
 
-Retrieves the variants in a gene. The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+Retrieves the variants in a gene.
+
+The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
 
 
 ## GA4GH
