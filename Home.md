@@ -58,6 +58,12 @@ Displays information about the files available in the Variant Browser for a give
 
 The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
 
+## Files
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/files/ALL.chr1.integrated_phase1_v3.20101123.snps_indels_svs.genotypes.vcf.gz/url
+
+Displays the URL where the given file(s) are available for download.
+
 ## Variants
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/segments/11:128446-128446/variants?species=hsapiens_grch37
