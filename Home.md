@@ -82,6 +82,13 @@ Retrieves the variants in a gene.
 
 The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
 
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/variants/10:100000005:G:C/exists?species=hsapiens_grch37
+
+Checks if a given variant is available in the Variant Browser for a given species. The variant must be specified as chromosome:position:reference[:alternate].
+
+The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+
+
 
 ## GA4GH
 
