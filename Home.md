@@ -66,21 +66,28 @@ Displays the URL where the given file(s) are available for download.
 
 ## Variants
 
-* http://www.ebi.ac.uk/eva/webservices/rest/v1/segments/11:128446-128446/variants?species=hsapiens_grch37
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/segments/11:128446-128446/variants?species=hsapiens_grch37<br/>
+http://www.ebi.ac.uk/eva/webservices/rest/v1/genes/PAX6/variants?species=hsapiens_grch37&limit=10
 
-Retrieves the variants in a genomic region.
+Retrieves the variants in a genomic region or a gene. A genomic region must be specified as chromosome:start-end.
 
 The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
 
 Other optional arguments allow to filter by different criteria:
 
-**annot-ct**: Consequence type
+**annot-ct**: Consequence type. Must be a SO accession like "SO:0001792" (without quotes).
 
-* http://www.ebi.ac.uk/eva/webservices/rest/v1/genes/PAX6/variants?species=hsapiens_grch37&limit=10
+**polyphen2**: Polyphen2 score. By default, it compares against the exact value, but < and > symbols can be provided like ">0.2" (without quotes).
 
-Retrieves the variants in a gene.
+**sift**: SIFT score. By default, it compares against the exact value, but < and > symbols can be provided like ">0.2" (without quotes).
 
-The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+**studies**: List of studies to restrict the search to.
+
+For big queries (such as those by gene), it is highly recommended to paginate the results, using the following options:
+
+**limit**: Maximum number of variants per page
+
+**skip**: Number of variants to skip (limit * page number)
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/variants/10:100000005:G:C/exists?species=hsapiens_grch37
 
