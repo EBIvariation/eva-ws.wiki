@@ -38,7 +38,6 @@ The species argument is mandatory and must be a combination of the fields "taxon
 
 Returns the number of files that have been registered in the archive.
 
-
 ## Studies
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/studies/PRJEB4019/summary<br/>
@@ -59,6 +58,12 @@ Displays information about the files available in the Variant Browser for a give
 The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
 
 ## Files
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/files/all?species=mmusculus_grcm38
+
+Displays information about all the files available in the Variant Browser for a given species.
+
+The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/files/ALL.chr1.integrated_phase1_v3.20101123.snps_indels_svs.genotypes.vcf.gz/url
 
