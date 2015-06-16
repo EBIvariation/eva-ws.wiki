@@ -100,7 +100,12 @@ Checks if a given variant is available in the Variant Browser for a given specie
 
 The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
 
-
-
 ## GA4GH
 
+EVA implements the GA4GH Beacon and Variants API. Please note that these web services work only for human data.
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/ga4gh/beacon?referenceName=10&start=356074&allele=C
+
+Checks if a given variant is available in the Variant Browser for a given species. The variant must be specified with a reference name (chromosome), start position and alternate allele.
+
+The optional argument "datasetIds" allows to restrict the query to a list of specific studies.
