@@ -109,3 +109,11 @@ EVA implements the GA4GH Beacon and Variants API. Please note that these web ser
 Checks if a given variant is available in the Variant Browser for a given species. The variant must be specified with a reference name (chromosome), start position and alternate allele.
 
 The optional argument "datasetIds" allows to restrict the query to a list of specific studies.
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/ga4gh/variantsets/search?datasetIds=PRJEB4019
+
+Displays information about the files available in the Variant Browser for a given dataset (equivalent to a study). The "datasetIds" argument is mandatory.
+
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/ga4gh/callsets/search?variantSetIds=EVAF00000003
+
+Displays information about the callsets (equivalent to samples) for a given variantset (equivalent to a file). The "variantSetIds" argument is mandatory.
