@@ -23,7 +23,7 @@ Returns the number of studies that have been registered in the archive.
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/meta/studies/all
 
-Displays information about all the studies that have been registered in the archive.
+Displays information about all the studies that have been registered in the archive. By default, it searches in the list of short variation studies. The "structural=true" argument must be provided to search in the DGVA repository, containing structural variation studies.
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/meta/studies/list?species=hsapiens_grch37
 
