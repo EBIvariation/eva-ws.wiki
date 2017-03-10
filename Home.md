@@ -94,6 +94,13 @@ For big queries (such as those by gene), it is highly recommended to paginate th
 
 **skip**: Number of variants to skip (limit * page number)
 
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/variants/rs192640268/info?species=hsapiens_grch37
+http://www.ebi.ac.uk/eva/webservices/rest/v1/variants/2:48000137:A:G/info?species=hsapiens_grch37
+
+Displays information about a single variant, given an identifier (rs, ss or any other) or genomic coordinates, reference and alternate alleles.
+
+The species argument is mandatory and must be a combination of the fields "taxonomyCode" (hsapiens) and "assemblyCode" (grch37) from the meta/species/list web service results, described above.
+
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/variants/10:100000005:G:C/exists?species=hsapiens_grch37
 
 Checks if a given variant is available in the Variant Browser for a given species. The variant must be specified as chromosome:position:reference[:alternate].
