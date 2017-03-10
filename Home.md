@@ -41,7 +41,7 @@ Returns the number of files that have been registered in the archive.
 ## Studies
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/studies/PRJEB4019/summary<br/>
-http://www.ebi.ac.uk/eva/webservices/rest/v1/studies/estd219/summary?structural=true
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/studies/estd219/summary?structural=true
 
 Displays information about a study. By default, it searches in the list of short variation studies. The "structural=true" argument must be provided to search in the DGVA repository, containing structural variation studies.
 
@@ -72,7 +72,7 @@ Displays the URL where the given file(s) are available for download.
 ## Variants
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/segments/11:128446-128446/variants?species=hsapiens_grch37<br/>
-http://www.ebi.ac.uk/eva/webservices/rest/v1/genes/PAX6/variants?species=hsapiens_grch37&limit=10
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/genes/PAX6/variants?species=hsapiens_grch37&limit=10
 
 Retrieves the variants in a genomic region or a gene. A genomic region must be specified as chromosome:start-end.
 
@@ -95,7 +95,7 @@ For big queries (such as those by gene), it is highly recommended to paginate th
 **skip**: Number of variants to skip (limit * page number)
 
 * http://www.ebi.ac.uk/eva/webservices/rest/v1/variants/rs192640268/info?species=hsapiens_grch37
-http://www.ebi.ac.uk/eva/webservices/rest/v1/variants/2:48000137:A:G/info?species=hsapiens_grch37
+* http://www.ebi.ac.uk/eva/webservices/rest/v1/variants/2:48000137:A:G/info?species=hsapiens_grch37
 
 Displays information about a single variant, given an identifier (rs, ss or any other) or genomic coordinates, reference and alternate alleles.
 
